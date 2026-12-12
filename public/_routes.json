@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "include": ["/*"],
+  "exclude": [
+    "/assets/*",
+    "/fonts/*",
+    "/screenshots/*",
+    "/*.woff2",
+    "/*.png",
+    "/*.ico",
+    "/*.svg",
+    "/*.jpg",
+    "/*.map",
+    "/sw.js",
+    "/workbox-*",
+    "/service-worker.js",
+    "/manifest.webmanifest",
+    "/robots.txt"
+  ]
+}
